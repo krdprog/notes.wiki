@@ -331,3 +331,17 @@ end
 
 - getter - метод чтения
 - setter - метод записи
+
+```ruby
+require './example_user'
+
+example = User.new
+example.name = "Foo"
+example.email = "foo@bar.com"
+
+example.formatted_email
+
+# или так:
+user = User.new(name: "Foo", email: "Bar")
+```
+Инициализация объектов передачей хешей в аргументах широко используется в Rails.
