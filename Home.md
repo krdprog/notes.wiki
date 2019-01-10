@@ -1,1 +1,1 @@
-https://github.com/krdprog/ruby-notes/wiki/Ruby-book
+https://github.com/krdprog/notes/wiki/Ruby-book
