@@ -1,1 +1,1 @@
-Welcome to the ruby-notes wiki!
+https://github.com/krdprog/ruby-notes/wiki/Ruby-book
